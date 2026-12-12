@@ -4,6 +4,9 @@ A Senior Backend Engineer (MSCS) in Los Angeles with 7+ years of experience buil
 gRPC/Protobuf APIs, PostgreSQL databases, and Redpanda/Kafka event pipelines on Kubernetes. Focused on low-latency
 systems, distributed consistency, and clean observability with Linkerd and OpenTelemetry.
 
+> **Public Code & Open Source:** Active public repositories and open-source projects are hosted
+> on [Codeberg](https://codeberg.com/neupaneanish).
+
 ## Tech Stack
 
 ### Languages
@@ -23,7 +26,7 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
   <img src="https://thesvg.org/icons/django/default.svg" width="24" alt="Django" title="Django" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/fastapi/default.svg" width="24" alt="FastAPI" title="FastAPI" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/angular/default.svg" width="24" alt="Angular" title="Angular" /> &nbsp;&nbsp;
-  <img src="https://thesvg.org/icons/solid/default.svg" width="24" alt="Solidjs" title="Solidjs" /> &nbsp;&nbsp;
+  <img src="https://thesvg.org/icons/solid/default.svg" width="24" alt="SolidJS" title="SolidJS" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/svelte/default.svg" width="24" alt="Svelte / SvelteKit" title="Svelte / SvelteKit" />
 </p>
 
@@ -48,7 +51,7 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
   <img src="https://thesvg.org/icons/opentelemetry/default.svg" width="24" alt="OpenTelemetry" title="OpenTelemetry" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/prometheus/default.svg" width="24" alt="Prometheus" title="Prometheus" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/grafana/default.svg" width="24" alt="Grafana" title="Grafana" /> &nbsp;&nbsp;
-  <img src="https://thesvg.org/icons/openobserve/default.svg" width="24" alt="Openobserve" title="Openobserve" /> &nbsp;&nbsp;
+  <img src="https://thesvg.org/icons/openobserve/default.svg" width="24" alt="OpenObserve" title="OpenObserve" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/aws/default.svg" width="24" alt="AWS" title="AWS" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/googlecloud/default.svg" width="24" alt="GCP" title="GCP" /> &nbsp;&nbsp;
   <img src="https://thesvg.org/icons/github-actions/default.svg" width="24" alt="GitHub Actions" title="GitHub Actions" /> &nbsp;&nbsp;
@@ -68,83 +71,83 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
   unifying logs, metrics, and traces in OpenTelemetry and OpenObserve to reduce observability costs by 44% and cut MTTR
   from 45m to 20m.
 
-## Follow Me
+## Connect with Anish Neupane
 
 ### Code, AI & Technical
 
 <p>
-  <a href="https://codeberg.com/neupaneanish"><img src="https://thesvg.org/icons/codeberg/default.svg" width="24" alt="Codeberg" title="Codeberg" /></a> &nbsp;&nbsp;
-  <a href="https://github.com/neupaneanish"><img src="https://thesvg.org/icons/github/default.svg" width="24" alt="GitHub" title="GitHub" /></a> &nbsp;&nbsp;
-  <a href="https://gitlab.com/neupaneanish"><img src="https://thesvg.org/icons/gitlab/default.svg" width="24" alt="GitLab" title="GitLab" /></a> &nbsp;&nbsp;
-  <a href="https://hub.docker.com/u/neupaneanish"><img src="https://thesvg.org/icons/docker/default.svg" width="24" alt="Docker Hub" title="Docker Hub" /></a> &nbsp;&nbsp;
-  <a href="https://huggingface.co/neupaneanish"><img src="https://thesvg.org/icons/huggingface/default.svg" width="24" alt="Hugging Face" title="Hugging Face" /></a> &nbsp;&nbsp;
-  <a href="https://stackoverflow.com/users/10495050/neupaneanish"><img src="https://thesvg.org/icons/stack-overflow/default.svg" width="24" alt="Stack Overflow" title="Stack Overflow" /></a> &nbsp;&nbsp;
-  <a href="https://codepen.io/neupaneanish"><img src="https://thesvg.org/icons/codepen/default.svg" width="24" alt="CodePen" title="CodePen" /></a> &nbsp;&nbsp;
-  <a href="https://codesandbox.io/u/neupaneanish"><img src="https://thesvg.org/icons/codesandbox/default.svg" width="24" alt="CodeSandbox" title="CodeSandbox" /></a> &nbsp;&nbsp;
-  <a href="https://pypi.org/user/neupaneanish"><img src="https://thesvg.org/icons/pypi/default.svg" width="24" alt="PyPI" title="PyPI" /></a> &nbsp;&nbsp;
-  <a href="https://npmjs.com/~neupaneanish"><img src="https://thesvg.org/icons/npm/default.svg" width="24" alt="npm" title="npm" /></a> &nbsp;&nbsp;
-  <a href="https://kaggle.com/neupaneanish"><img src="https://thesvg.org/icons/kaggle/default.svg" width="24" alt="Kaggle" title="Kaggle" /></a>
+  <a href="https://codeberg.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/codeberg/default.svg" width="24" alt="Anish Neupane on Codeberg" title="Codeberg" /></a> &nbsp;&nbsp;
+  <a href="https://github.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/github/default.svg" width="24" alt="Anish Neupane on GitHub" title="GitHub" /></a> &nbsp;&nbsp;
+  <a href="https://gitlab.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/gitlab/default.svg" width="24" alt="Anish Neupane on GitLab" title="GitLab" /></a> &nbsp;&nbsp;
+  <a href="https://hub.docker.com/u/neupaneanish" rel="me"><img src="https://thesvg.org/icons/docker/default.svg" width="24" alt="Anish Neupane on Docker Hub" title="Docker Hub" /></a> &nbsp;&nbsp;
+  <a href="https://huggingface.co/neupaneanish" rel="me"><img src="https://thesvg.org/icons/huggingface/default.svg" width="24" alt="Anish Neupane on Hugging Face" title="Hugging Face" /></a> &nbsp;&nbsp;
+  <a href="https://stackoverflow.com/users/10495050/neupaneanish" rel="me"><img src="https://thesvg.org/icons/stack-overflow/default.svg" width="24" alt="Anish Neupane on Stack Overflow" title="Stack Overflow" /></a> &nbsp;&nbsp;
+  <a href="https://codepen.io/neupaneanish" rel="me"><img src="https://thesvg.org/icons/codepen/default.svg" width="24" alt="Anish Neupane on CodePen" title="CodePen" /></a> &nbsp;&nbsp;
+  <a href="https://codesandbox.io/u/neupaneanish" rel="me"><img src="https://thesvg.org/icons/codesandbox/default.svg" width="24" alt="Anish Neupane on CodeSandbox" title="CodeSandbox" /></a> &nbsp;&nbsp;
+  <a href="https://pypi.org/user/neupaneanish" rel="me"><img src="https://thesvg.org/icons/pypi/default.svg" width="24" alt="Anish Neupane on PyPI" title="PyPI" /></a> &nbsp;&nbsp;
+  <a href="https://npmjs.com/~neupaneanish" rel="me"><img src="https://thesvg.org/icons/npm/default.svg" width="24" alt="Anish Neupane on npm" title="npm" /></a> &nbsp;&nbsp;
+  <a href="https://kaggle.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/kaggle/default.svg" width="24" alt="Anish Neupane on Kaggle" title="Kaggle" /></a>
 </p>
 
 ### Professional & Profile
 
 <p>
-  <a href="https://linkedin.com/in/neupaneanish"><img src="https://thesvg.org/icons/linkedin/default.svg" width="24" alt="LinkedIn" title="LinkedIn" /></a> &nbsp;&nbsp;
-  <a href="https://linktr.ee/neupaneanish"><img src="https://thesvg.org/icons/linktree/default.svg" width="24" alt="Linktree" title="Linktree" /></a> &nbsp;&nbsp;
-  <a href="https://about.me/neupaneanish"><img src="https://thesvg.org/icons/aboutdotme/default.svg" width="24" alt="About.me" title="About.me" /></a>
+  <a href="https://linkedin.com/in/neupaneanish" rel="me"><img src="https://thesvg.org/icons/linkedin/default.svg" width="24" alt="Anish Neupane on LinkedIn" title="LinkedIn" /></a> &nbsp;&nbsp;
+  <a href="https://linktr.ee/neupaneanish" rel="me"><img src="https://thesvg.org/icons/linktree/default.svg" width="24" alt="Anish Neupane on Linktree" title="Linktree" /></a> &nbsp;&nbsp;
+  <a href="https://about.me/neupaneanish" rel="me"><img src="https://thesvg.org/icons/aboutdotme/default.svg" width="24" alt="Anish Neupane on About.me" title="About.me" /></a>
 </p>
 
 ### Writing & Publishing
 
 <p>
-  <a href="https://medium.com/@neupaneanish"><img src="https://thesvg.org/icons/medium/default.svg" width="24" alt="Medium" title="Medium" /></a> &nbsp;&nbsp;
-  <a href="https://dev.to/neupaneanish"><img src="https://thesvg.org/icons/devdotto/default.svg" width="24" alt="DEV Community" title="DEV Community" /></a> &nbsp;&nbsp;
-  <a href="https://neupaneanish.blogspot.com"><img src="https://thesvg.org/icons/blogger/default.svg" width="24" alt="Blogger" title="Blogger" /></a> &nbsp;&nbsp;
-  <a href="https://neupaneanish.wordpress.com"><img src="https://thesvg.org/icons/wordpress/default.svg" width="24" alt="WordPress" title="WordPress" /></a> &nbsp;&nbsp;
-  <a href="https://tumblr.com/neupaneanish"><img src="https://thesvg.org/icons/tumblr/default.svg" width="24" alt="Tumblr" title="Tumblr" /></a>
+  <a href="https://medium.com/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/medium/default.svg" width="24" alt="Anish Neupane on Medium" title="Medium" /></a> &nbsp;&nbsp;
+  <a href="https://dev.to/neupaneanish" rel="me"><img src="https://thesvg.org/icons/devdotto/default.svg" width="24" alt="Anish Neupane on DEV Community" title="DEV Community" /></a> &nbsp;&nbsp;
+  <a href="https://neupaneanish.blogspot.com" rel="me"><img src="https://thesvg.org/icons/blogger/default.svg" width="24" alt="Anish Neupane on Blogger" title="Blogger" /></a> &nbsp;&nbsp;
+  <a href="https://neupaneanish.wordpress.com" rel="me"><img src="https://thesvg.org/icons/wordpress/default.svg" width="24" alt="Anish Neupane on WordPress" title="WordPress" /></a> &nbsp;&nbsp;
+  <a href="https://tumblr.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/tumblr/default.svg" width="24" alt="Anish Neupane on Tumblr" title="Tumblr" /></a>
 </p>
 
 ### Social & Microblogging
 
 <p>
-  <a href="https://twitter.com/neupaneanish"><img src="https://thesvg.org/icons/twitter/default.svg" width="24" alt="Twitter / X" title="Twitter / X" /></a> &nbsp;&nbsp;
-  <a href="https://bsky.app/profile/neupaneanish.bsky.social"><img src="https://thesvg.org/icons/bluesky/default.svg" width="24" alt="Bluesky" title="Bluesky" /></a> &nbsp;&nbsp;
-  <a href="https://threads.com/@neupaneanish"><img src="https://thesvg.org/icons/threads/default.svg" width="24" alt="Threads" title="Threads" /></a> &nbsp;&nbsp;
-  <a href="https://facebook.com/neupaneanish"><img src="https://thesvg.org/icons/facebook/default.svg" width="24" alt="Facebook" title="Facebook" /></a> &nbsp;&nbsp;
-  <a href="https://instagram.com/neupaneanish"><img src="https://thesvg.org/icons/instagram/default.svg" width="24" alt="Instagram" title="Instagram" /></a> &nbsp;&nbsp;
-  <a href="https://pinterest.com/neupaneanish"><img src="https://thesvg.org/icons/pinterest/default.svg" width="24" alt="Pinterest" title="Pinterest" /></a> &nbsp;&nbsp;
-  <a href="https://snapchat.com/@neupaneanish"><img src="https://thesvg.org/icons/snapchat/default.svg" width="24" alt="Snapchat" title="Snapchat" /></a> &nbsp;&nbsp;
-  <a href="https://reddit.com/user/neupaneanish"><img src="https://thesvg.org/icons/reddit/default.svg" width="24" alt="Reddit" title="Reddit" /></a> &nbsp;&nbsp;
-  <a href="https://bere.al/neupaneanish"><img src="https://thesvg.org/icons/bereal/default.svg" width="24" alt="BeReal" title="BeReal" /></a>
+  <a href="https://twitter.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/twitter/default.svg" width="24" alt="Anish Neupane on X / Twitter" title="X / Twitter" /></a> &nbsp;&nbsp;
+  <a href="https://bsky.app/profile/neupaneanish.bsky.social" rel="me"><img src="https://thesvg.org/icons/bluesky/default.svg" width="24" alt="Anish Neupane on Bluesky" title="Bluesky" /></a> &nbsp;&nbsp;
+  <a href="https://threads.com/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/threads/default.svg" width="24" alt="Anish Neupane on Threads" title="Threads" /></a> &nbsp;&nbsp;
+  <a href="https://facebook.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/facebook/default.svg" width="24" alt="Anish Neupane on Facebook" title="Facebook" /></a> &nbsp;&nbsp;
+  <a href="https://instagram.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/instagram/default.svg" width="24" alt="Anish Neupane on Instagram" title="Instagram" /></a> &nbsp;&nbsp;
+  <a href="https://pinterest.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/pinterest/default.svg" width="24" alt="Anish Neupane on Pinterest" title="Pinterest" /></a> &nbsp;&nbsp;
+  <a href="https://snapchat.com/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/snapchat/default.svg" width="24" alt="Anish Neupane on Snapchat" title="Snapchat" /></a> &nbsp;&nbsp;
+  <a href="https://reddit.com/user/neupaneanish" rel="me"><img src="https://thesvg.org/icons/reddit/default.svg" width="24" alt="Anish Neupane on Reddit" title="Reddit" /></a> &nbsp;&nbsp;
+  <a href="https://bere.al/neupaneanish" rel="me"><img src="https://thesvg.org/icons/bereal/default.svg" width="24" alt="Anish Neupane on BeReal" title="BeReal" /></a>
 </p>
 
 ### Chat & Communities
 
 <p>
-  <a href="https://discord.com/users/neupaneanish"><img src="https://thesvg.org/icons/discord/default.svg" width="24" alt="Discord" title="Discord" /></a> &nbsp;&nbsp;
-  <a href="https://t.me/neupaneanish"><img src="https://thesvg.org/icons/telegram/default.svg" width="24" alt="Telegram" title="Telegram" /></a> &nbsp;&nbsp;
-  <a href="https://wa.me/@neupaneanish"><img src="https://thesvg.org/icons/whatsapp/default.svg" width="24" alt="WhatsApp" title="WhatsApp" /></a>
+  <a href="https://discord.com/users/neupaneanish" rel="me"><img src="https://thesvg.org/icons/discord/default.svg" width="24" alt="Anish Neupane on Discord" title="Discord" /></a> &nbsp;&nbsp;
+  <a href="https://t.me/neupaneanish" rel="me"><img src="https://thesvg.org/icons/telegram/default.svg" width="24" alt="Anish Neupane on Telegram" title="Telegram" /></a> &nbsp;&nbsp;
+  <a href="https://wa.me/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/whatsapp/default.svg" width="24" alt="Anish Neupane on WhatsApp" title="WhatsApp" /></a>
 </p>
 
 ### Video, Media & Design
 
 <p>
-  <a href="https://youtube.com/@neupaneanish"><img src="https://thesvg.org/icons/youtube/default.svg" width="24" alt="YouTube" title="YouTube" /></a> &nbsp;&nbsp;
-  <a href="https://twitch.tv/neupaneanish"><img src="https://thesvg.org/icons/twitch/default.svg" width="24" alt="Twitch" title="Twitch" /></a> &nbsp;&nbsp;
-  <a href="https://tiktok.com/@neupane.anish"><img src="https://thesvg.org/icons/tiktok/default.svg" width="24" alt="TikTok" title="TikTok" /></a> &nbsp;&nbsp;
-  <a href="https://vimeo.com/neupaneanish"><img src="https://thesvg.org/icons/vimeo/default.svg" width="24" alt="Vimeo" title="Vimeo" /></a> &nbsp;&nbsp;
-  <a href="https://unsplash.com/@neupaneanish"><img src="https://thesvg.org/icons/unsplash/default.svg" width="24" alt="Unsplash" title="Unsplash" /></a> &nbsp;&nbsp;
-  <a href="https://behance.net/neupaneanish"><img src="https://thesvg.org/icons/behance/default.svg" width="24" alt="Behance" title="Behance" /></a> &nbsp;&nbsp;
-  <a href="https://figma.com/@neupaneanish"><img src="https://thesvg.org/icons/figma/default.svg" width="24" alt="Figma" title="Figma" /></a> &nbsp;&nbsp;
-  <a href="https://dribbble.com/neupaneanish"><img src="https://thesvg.org/icons/dribbble/default.svg" width="24" alt="Dribbble" title="Dribbble" /></a>
+  <a href="https://youtube.com/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/youtube/default.svg" width="24" alt="Anish Neupane on YouTube" title="YouTube" /></a> &nbsp;&nbsp;
+  <a href="https://twitch.tv/neupaneanish" rel="me"><img src="https://thesvg.org/icons/twitch/default.svg" width="24" alt="Anish Neupane on Twitch" title="Twitch" /></a> &nbsp;&nbsp;
+  <a href="https://tiktok.com/@neupane.anish" rel="me"><img src="https://thesvg.org/icons/tiktok/default.svg" width="24" alt="Anish Neupane on TikTok" title="TikTok" /></a> &nbsp;&nbsp;
+  <a href="https://vimeo.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/vimeo/default.svg" width="24" alt="Anish Neupane on Vimeo" title="Vimeo" /></a> &nbsp;&nbsp;
+  <a href="https://unsplash.com/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/unsplash/default.svg" width="24" alt="Anish Neupane on Unsplash" title="Unsplash" /></a> &nbsp;&nbsp;
+  <a href="https://behance.net/neupaneanish" rel="me"><img src="https://thesvg.org/icons/behance/default.svg" width="24" alt="Anish Neupane on Behance" title="Behance" /></a> &nbsp;&nbsp;
+  <a href="https://figma.com/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/figma/default.svg" width="24" alt="Anish Neupane on Figma" title="Figma" /></a> &nbsp;&nbsp;
+  <a href="https://dribbble.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/dribbble/default.svg" width="24" alt="Anish Neupane on Dribbble" title="Dribbble" /></a>
 </p>
 
 ### Freelance, Support & Gaming
 
 <p>
-  <a href="https://fiverr.com/neupaneanish"><img src="https://thesvg.org/icons/fiverr/default.svg" width="24" alt="Fiverr" title="Fiverr" /></a> &nbsp;&nbsp;
-  <a href="https://freelancer.com/u/neupaneanish"><img src="https://thesvg.org/icons/freelancer/default.svg" width="24" alt="Freelancer" title="Freelancer" /></a> &nbsp;&nbsp;
-  <a href="https://buymeacoffee.com/neupaneanish"><img src="https://thesvg.org/icons/buy-me-a-coffee/default.svg" width="24" alt="Buy Me a Coffee" title="Buy Me a Coffee" /></a> &nbsp;&nbsp;
-  <a href="https://www.paypal.com/paypalme/neupaneanish"><img src="https://thesvg.org/icons/paypal/default.svg" width="24" alt="PayPal" title="PayPal" /></a> &nbsp;&nbsp;
-  <a href="https://chess.com/member/neupaneanish"><img src="https://thesvg.org/icons/chessdotcom/default.svg" width="24" alt="Chess.com" title="Chess.com" /></a>
+  <a href="https://fiverr.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/fiverr/default.svg" width="24" alt="Anish Neupane on Fiverr" title="Fiverr" /></a> &nbsp;&nbsp;
+  <a href="https://freelancer.com/u/neupaneanish" rel="me"><img src="https://thesvg.org/icons/freelancer/default.svg" width="24" alt="Anish Neupane on Freelancer" title="Freelancer" /></a> &nbsp;&nbsp;
+  <a href="https://buymeacoffee.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/buy-me-a-coffee/default.svg" width="24" alt="Anish Neupane on Buy Me a Coffee" title="Buy Me a Coffee" /></a> &nbsp;&nbsp;
+  <a href="https://www.paypal.com/paypalme/neupaneanish" rel="me"><img src="https://thesvg.org/icons/paypal/default.svg" width="24" alt="Anish Neupane on PayPal" title="PayPal" /></a> &nbsp;&nbsp;
+  <a href="https://chess.com/member/neupaneanish" rel="me"><img src="https://thesvg.org/icons/chessdotcom/default.svg" width="24" alt="Anish Neupane on Chess.com" title="Chess.com" /></a>
 </p>
