@@ -76,7 +76,7 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
 ### Code, AI & Technical
 
 <p>
-  <a href="https://codeberg.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/codeberg/default.svg" width="24" alt="Anish Neupane on Codeberg" title="Codeberg" /></a> &nbsp;&nbsp;
+  <a href="https://codeberg.org/neupaneanish" rel="me"><img src="https://thesvg.org/icons/codeberg/default.svg" width="24" alt="Anish Neupane on Codeberg" title="Codeberg" /></a> &nbsp;&nbsp;
   <a href="https://github.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/github/default.svg" width="24" alt="Anish Neupane on GitHub" title="GitHub" /></a> &nbsp;&nbsp;
   <a href="https://gitlab.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/gitlab/default.svg" width="24" alt="Anish Neupane on GitLab" title="GitLab" /></a> &nbsp;&nbsp;
   <a href="https://hub.docker.com/u/neupaneanish" rel="me"><img src="https://thesvg.org/icons/docker/default.svg" width="24" alt="Anish Neupane on Docker Hub" title="Docker Hub" /></a> &nbsp;&nbsp;
