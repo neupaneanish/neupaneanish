@@ -7,6 +7,8 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
 > **Public Code & Open Source:** Active public repositories and open-source projects are hosted
 > on [Codeberg](https://codeberg.org/neupaneanish).
 
+---
+
 ## Tech Stack
 
 ### Languages
@@ -71,7 +73,19 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
   unifying logs, metrics, and traces in OpenTelemetry and OpenObserve to reduce observability costs by 44% and cut MTTR
   from 45m to 20m.
 
-## Connect with Anish Neupane
+---
+
+## Projects
+
+- [**Authentication**](https://codeberg.org/neupaneanish/authentication)
+- [**Profile**](https://codeberg.org/neupaneanish/profile)
+- [**Database**](https://codeberg.org/neupaneanish/database)
+- [**Protobuf**](https://codeberg.org/neupaneanish/protobuf)
+- [**Dashboard**](https://codeberg.org/neupaneanish/dashboard)
+
+---
+
+## Connect
 
 ### Code, AI & Technical
 
@@ -93,7 +107,8 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
 
 <p>
   <a href="https://linkedin.com/in/neupaneanish" rel="me"><img src="https://thesvg.org/icons/linkedin/default.svg" width="24" alt="Anish Neupane on LinkedIn" title="LinkedIn" /></a> &nbsp;&nbsp;
-  <a href="https://linktr.ee/neupaneanish" rel="me"><img src="https://thesvg.org/icons/linktree/default.svg" width="24" alt="Anish Neupane on Linktree" title="Linktree" /></a> &nbsp;&nbsp;
+  <a href="https://linktr.ee/neupaneanish" rel="me"><img src="https://thesvg.org/icons/linktree/default.svg" width="24" alt="Anish Neupane on Linktree" title="Linktree" /></a>
+  <a href="https://gravatar.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/gravatar/default.svg" width="24" alt="Anish Neupane on Gravatar" title="Linktree" /></a> &nbsp;&nbsp;
   <a href="https://about.me/neupaneanish" rel="me"><img src="https://thesvg.org/icons/aboutdotme/default.svg" width="24" alt="Anish Neupane on About.me" title="About.me" /></a>
 </p>
 
@@ -117,7 +132,8 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
   <a href="https://instagram.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/instagram/default.svg" width="24" alt="Anish Neupane on Instagram" title="Instagram" /></a> &nbsp;&nbsp;
   <a href="https://pinterest.com/neupaneanish" rel="me"><img src="https://thesvg.org/icons/pinterest/default.svg" width="24" alt="Anish Neupane on Pinterest" title="Pinterest" /></a> &nbsp;&nbsp;
   <a href="https://snapchat.com/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/snapchat/default.svg" width="24" alt="Anish Neupane on Snapchat" title="Snapchat" /></a> &nbsp;&nbsp;
-  <a href="https://reddit.com/user/neupaneanish" rel="me"><img src="https://thesvg.org/icons/reddit/default.svg" width="24" alt="Anish Neupane on Reddit" title="Reddit" /></a> &nbsp;&nbsp;
+  <a href="https://reddit.com/user/neupaneanish" rel="me"><img src="https://thesvg.org/icons/reddit/default.svg" width="24" alt="Anish Neupane on Reddit" title="Reddit" /></a> &nbsp;&nbsp;  
+  <a href="https://mastodon.social/@neupaneanish" rel="me"><img src="https://thesvg.org/icons/mastodon/default.svg" width="24" alt="Anish Neupane on Mastodon" title="Reddit" /></a> &nbsp;&nbsp;
   <a href="https://bere.al/neupaneanish" rel="me"><img src="https://thesvg.org/icons/bereal/default.svg" width="24" alt="Anish Neupane on BeReal" title="BeReal" /></a>
 </p>
 
@@ -151,3 +167,7 @@ systems, distributed consistency, and clean observability with Linkerd and OpenT
   <a href="https://www.paypal.com/paypalme/neupaneanish" rel="me"><img src="https://thesvg.org/icons/paypal/default.svg" width="24" alt="Anish Neupane on PayPal" title="PayPal" /></a> &nbsp;&nbsp;
   <a href="https://chess.com/member/neupaneanish" rel="me"><img src="https://thesvg.org/icons/chessdotcom/default.svg" width="24" alt="Anish Neupane on Chess.com" title="Chess.com" /></a>
 </p>
+
+---
+
+&copy; Anish Neupane 2026
