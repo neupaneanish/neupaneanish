@@ -5,7 +5,7 @@ gRPC/Protobuf APIs, PostgreSQL databases, and Redpanda/Kafka event pipelines on 
 systems, distributed consistency, and clean observability with Linkerd and OpenTelemetry.
 
 > **Public Code & Open Source:** Active public repositories and open-source projects are hosted
-> on [Codeberg](https://codeberg.com/neupaneanish).
+> on [Codeberg](https://codeberg.org/neupaneanish).
 
 ## Tech Stack
 
